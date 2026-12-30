@@ -1,4 +1,4 @@
-# Hey, I'm Ahir 👋
+# Hey, I'm Ahir 
 
 ### CS Graduate | AI & ML Enthusiast 
 
